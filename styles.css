@@ -1,0 +1,93 @@
+:root {
+  color-scheme: dark;
+  --bg: #0d1020;
+  --panel: #151a2f;
+  --text: #f0f3ff;
+  --accent: #58d3ff;
+  --warning: #ff7f50;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at top, #1c2450 0%, var(--bg) 50%);
+  color: var(--text);
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+.game-shell {
+  width: min(960px, 95vw);
+  background: color-mix(in oklab, var(--panel), black 10%);
+  border: 1px solid color-mix(in oklab, var(--accent), black 65%);
+  border-radius: 16px;
+  padding: 1rem 1rem 1.25rem;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+}
+
+header h1 {
+  margin: 0;
+}
+
+header p {
+  margin: 0.35rem 0 0.75rem;
+  opacity: 0.9;
+}
+
+.play-link {
+  display: inline-block;
+  text-decoration: none;
+  background: #8fffaf;
+  color: #03220c;
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.hud {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+  font-size: 1.05rem;
+  flex-wrap: wrap;
+}
+
+.hud button {
+  background: var(--accent);
+  color: #001018;
+  border: 0;
+  border-radius: 10px;
+  padding: 0.4rem 0.85rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+#restart {
+  margin-left: auto;
+}
+
+canvas {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: linear-gradient(#8fd4ff 0 65%, #3f7f34 65% 100%);
+}
+
+.message {
+  margin: 0.75rem 0 0;
+  color: #fefefe;
+  font-weight: 600;
+  min-height: 1.4rem;
+}
+
+.game-over {
+  color: var(--warning);
+}

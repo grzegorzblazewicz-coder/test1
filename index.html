@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skate Rush</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <header>
+      <h1>🛹 Skate Rush</h1>
+      <p>Hit <strong>Space</strong> or tap <strong>Jump</strong> to dodge cones and keep your run alive.</p>
+      <p><a class="play-link" href="/" target="_blank" rel="noopener">▶ Play Skate Rush</a></p>
+    </header>
+
+    <section class="hud" aria-live="polite">
+      <div>Score: <span id="score">0</span></div>
+      <div>Best: <span id="best">0</span></div>
+      <button id="jump" type="button">Jump</button>
+      <button id="restart" type="button">Restart</button>
+    </section>
+
+    <canvas id="game" width="900" height="360" role="img" aria-label="A skateboarder dodging cones"></canvas>
+
+    <p id="message" class="message">Press Space or tap Jump to start!</p>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
